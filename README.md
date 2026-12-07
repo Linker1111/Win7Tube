@@ -1,0 +1,1 @@
+A YouTube client for Windows 7 (32-bit) built using cURL. Extract the files, open the file named "buildcsc," and follow the provided instructions to complete the download; once that is done, the client will be ready for use.
